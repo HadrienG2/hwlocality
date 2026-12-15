@@ -108,8 +108,8 @@ fn setup_vendored_hwloc(min_required_version: &str) {
         .expect("No major version in min_required_version")
     {
         "2" => (
-            "2.15.0",
-            hex("cd6c6a2ce760a3d0a3d4f4adceeac8816478981a98cd8ebf3cadb72dc9a3f161"),
+            "2.16.0",
+            hex("ab538430fb4808be68c11a5fee0c49420673b936de2e4e07f92cb659b56dfa24"),
         ),
         other => panic!("Please add support for bundling hwloc v{other}.x"),
     };
